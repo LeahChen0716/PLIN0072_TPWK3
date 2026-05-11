@@ -1,0 +1,311 @@
+
+=== INSTRUCT CANDIDATES ===
+
+Candidate 1
+----------------------------------------------------------------------
+Context:
+A: Hello , come in , I've been waiting for you .
+B: Than you , I'm not late , am I ?
+A: No , no , no , not at all.It ' s just that I've been looking forward to meeting you .
+B: Well , thank you , but it's not all that hard to do , you know . I've been calling your office and sending you proposals for about two years now , and you've never responded before .
+A: Ha , ha , ha ! Yes , I guess I deserved that . Let me explain , okay ?
+B: Please , I wish you would .
+A: Well , as you probably know I buy from a selected group of suppliers and don't , as a rule , deal with new people .
+B: Yes , I know that . It's why Ive been trying to become one of those suppliers . I hear you're a good man to do business with .
+A: I'm very old-fashioned . I believe in loyalty.Once I start a sales relationship with someone , I stay with him or her , and we so most of our business on the phone . I expect their absolute best price possible and don't haggle.But if I find out they screwed me over , then I find another supplier .
+B: That's pretty much what I heard .
+A: Well , those are my terms . As long as you honor them , we do business.If you break faith and try to take advantage , I'll find someone else to work with . Can you live with that ?
+
+Human next turn (directive): No problem at all , Mike . Just give me the chance .
+Model next turn (inform): I think it sounds like a fair system, and I'm not one to look for ways to take advantage of others, so I don't see that being a problem.
+
+Candidate 2
+----------------------------------------------------------------------
+Context:
+A: why are you so upset today , Maria ? Cheer up !
+B: oh , Iris , it ’ s about the job with the PR company .
+A: it ’ s a great opportunity . You should be happy with the offer .
+B: but my mother won ’ t allow me to accept any part-time job . I ’ m afraid she will say no again .
+A: why ? It ’ s unfair . You can learn a lot from it .
+B: she says a part-time job is cursed blessing . It takes so much time and energy that I won ’ t be able to focus on my studys .
+A: that may be true . But I ’ m sure you ’ re able to find a balance between them . Why not try it ?
+B: I turned down quite a few offers before for her sake . But I ’ m a senior now , I don ’ t want to miss the chance this time .
+A: I agree with you but I think you really need to talk to your mother and tell her what's on your mind .
+
+Human next turn (commissive): I ’ ll try , but what if she insists ?
+Model next turn (inform): I've tried to explain it to her before, but she never listens to me; I don't know if she's just not willing to understand.
+
+Candidate 3
+----------------------------------------------------------------------
+Context:
+A: Hi , are you Catherine ?
+B: Yes , Jason , right ? Nice to meet you . Welcome to Taiwan .
+A: Thanks , good to meet you , too .
+B: You had a long flight , you must be tired .
+A: Yes , and the food was horrible !
+B: Oh , sorry to hear that . But , don worry ! Taiwan has plenty of great things to eat . First , lets get you to the hotel .
+
+Human next turn (question): Great ! How will we be getting there ?
+Model next turn (question): Before that, though, can I grab a coffee or something to wake me up?
+
+Candidate 4
+----------------------------------------------------------------------
+Context:
+A: I hate landing in the sand trap ! Now I'm probably going to waste strokes getting it out .
+B: At least you haven't landed in the water yet . I've done that on the last two holes .
+A: Could you hand me my wedge ? I'll try ...
+
+Human next turn (commissive): Here you go . I'll wait for you to get on the green before I putt .
+Model next turn (inform): Just be careful not to hit your ball under the green, I just saw a few bunkers over by the slope.
+
+Candidate 5
+----------------------------------------------------------------------
+Context:
+A: Who's that striking woman over there ?
+B: Hm ? Oh , that's Alice . She's totally mad . Don't get yourself in a room alone with her .
+A: Really ? Why not ? She looks great .
+B: Yes , I know , but she's dangerous .
+A: Really ? Tell me more .
+B: Well , I'm not one to gossip , as you know , but rumor has it that she sued her former boss for sexual harassment .
+A: Wow , crikey . So what happened ?
+B: Well , this is just between ourselves , of course , but he was her lover and he wanted to leave her , so she got revenge . I heard him say she was a dangerous woman .
+A: Wow .
+B: Oh , while we're on the subject , what happened to you and your secretary ?
+A: I have no idea what you're talking about .
+B: Oh , come on . Everybody knows .
+A: Could you excuse me a moment ? I have to make a phone call
+
+Human next turn (commissive): Oh , sure .
+Model next turn (inform): Now we've got a chance to really talk, without our friend interrupting us.
+
+Candidate 6
+----------------------------------------------------------------------
+Context:
+A: May , is the university a terrible place ?
+B: Surely not . Life in the university is fun . Why did you ask ?
+A: Because you study day in and day out for the entrance exam . So I figure you would study even harder after you ’ Ve got in .
+B: Studying in the university is not easy , but it's not as arduous as you think .
+A: How do you know that ? You haven't got in yet .
+B: Of course I know . I once attended Lisa's class , sitting quietly at the back of the classroom .
+A: Oh , really ? Were you not caught ?
+B: Of course not . You are allowed to attend any lecture , only if there are empty seats for you and you don't disturb the class . In universities , you study in a free and creative environment .
+A: What do you want to study in the university ? Have you thought about it ?
+B: This question has really been bothering me . I like Chinese literature , you know . But economics is really hot now , and it has a very good career prospect .
+A: I will choose what I like . You don't know what a torture it is for me to study English , because I don't like English .
+B: Though I like Chinese literature very much , I'm also interested in economics . It's a tough choice to make .
+A: You can decide later . You will have choices before you submit your university application form .
+
+Human next turn (commissive): Right . I have lots of time to think carefully before I make my final decision .
+Model next turn (inform): I think I can major in Chinese literature and minor in economics, that way I have a backup plan.
+
+Candidate 7
+----------------------------------------------------------------------
+Context:
+A: Hello .
+B: Hello . Is there anything I can do for you ?
+A: Yes , please . I'd like to open a savings account . Would you please give me some advice ?
+
+Human next turn (commissive): Certainly , I'll be very happy to help you . Usually we offer current or fixed accounts for individuals .
+Model next turn (question): We have several types of savings accounts, including high-yield savings and certificates of deposit - which one are you leaning towards?
+
+Candidate 8
+----------------------------------------------------------------------
+Context:
+A: Hi , Mary , you have been a secretary for several years in this company . Could you tell me what a secretary should do for a meeting or a conference ?
+B: Well , an important part of the duties of a secretary , I think , is to do well the preparation work for the meeting .
+A: What should a secretary do to prepare for a meeting ? Can you tell me a bit more about it ?
+
+Human next turn (inform): First of all , the agenda should be prepared before the meeting . Then you should ensure that those entitled to be present are properly informed .
+Model next turn (inform): "It involves arranging the agenda, preparing meeting materials, making travel arrangements for speakers, coordinating with attendees, and also taking care of any other logistical tasks needed to ensure the meeting runs smoothly."
+
+Candidate 9
+----------------------------------------------------------------------
+Context:
+A: Operator , I want to make a correct oversea phone call to Beijing .
+B: Who would you like to talk to ?
+A: Rachel Jason .
+B: What is phone number ?
+A: The code is 880 , the area code is 010 , and the local number is 8824578 4
+B: Your name , please .
+
+Human next turn (commissive): Manicole Tan .
+Model next turn (inform): David Wilson .
+
+Candidate 10
+----------------------------------------------------------------------
+Context:
+A: Operator , I want to make a correct oversea phone call to Beijing .
+B: Who would you like to talk to ?
+A: Rachel Jason .
+B: What is phone number ?
+A: The code is 880 , the area code is 010 , and the local number is 8824578 4
+B: Your name , please .
+A: Manicole Tan .
+B: hold on , please .
+
+Human next turn (commissive): Ok , thank you .
+Model next turn (inform): I've got my wallet right here, is there a service fee I need to pay for this call.
+
+
+=== BASE CANDIDATES ===
+
+Candidate 1
+----------------------------------------------------------------------
+Context:
+A: Hello , come in , I've been waiting for you .
+B: Than you , I'm not late , am I ?
+A: No , no , no , not at all.It ' s just that I've been looking forward to meeting you .
+B: Well , thank you , but it's not all that hard to do , you know . I've been calling your office and sending you proposals for about two years now , and you've never responded before .
+A: Ha , ha , ha ! Yes , I guess I deserved that . Let me explain , okay ?
+B: Please , I wish you would .
+A: Well , as you probably know I buy from a selected group of suppliers and don't , as a rule , deal with new people .
+B: Yes , I know that . It's why Ive been trying to become one of those suppliers . I hear you're a good man to do business with .
+A: I'm very old-fashioned . I believe in loyalty.Once I start a sales relationship with someone , I stay with him or her , and we so most of our business on the phone . I expect their absolute best price possible and don't haggle.But if I find out they screwed me over , then I find another supplier .
+B: That's pretty much what I heard .
+A: Well , those are my terms . As long as you honor them , we do business.If you break faith and try to take advantage , I'll find someone else to work with . Can you live with that ?
+
+Human next turn (directive): No problem at all , Mike . Just give me the chance .
+Model next turn (question): I think I can, but can I ask, what made you decide to meet with me now, after two years of not responding to my proposals?
+
+Candidate 2
+----------------------------------------------------------------------
+Context:
+A: why are you so upset today , Maria ? Cheer up !
+B: oh , Iris , it ’ s about the job with the PR company .
+A: it ’ s a great opportunity . You should be happy with the offer .
+B: but my mother won ’ t allow me to accept any part-time job . I ’ m afraid she will say no again .
+A: why ? It ’ s unfair . You can learn a lot from it .
+B: she says a part-time job is cursed blessing . It takes so much time and energy that I won ’ t be able to focus on my studys .
+A: that may be true . But I ’ m sure you ’ re able to find a balance between them . Why not try it ?
+B: I turned down quite a few offers before for her sake . But I ’ m a senior now , I don ’ t want to miss the chance this time .
+A: I agree with you but I think you really need to talk to your mother and tell her what's on your mind .
+B: I ’ ll try , but what if she insists ?
+A: just let her know that the experience will be both amazing and rewarding . And more importantly , you can manage both your study and the job .
+
+Human next turn (question): do you think it will work ?
+Model next turn (question): I hope she'll listen to me this time, but what if she still says no and threatens to cut off my allowance like she did last time?
+
+Candidate 3
+----------------------------------------------------------------------
+Context:
+A: why are you so upset today , Maria ? Cheer up !
+B: oh , Iris , it ’ s about the job with the PR company .
+A: it ’ s a great opportunity . You should be happy with the offer .
+B: but my mother won ’ t allow me to accept any part-time job . I ’ m afraid she will say no again .
+A: why ? It ’ s unfair . You can learn a lot from it .
+B: she says a part-time job is cursed blessing . It takes so much time and energy that I won ’ t be able to focus on my studys .
+A: that may be true . But I ’ m sure you ’ re able to find a balance between them . Why not try it ?
+B: I turned down quite a few offers before for her sake . But I ’ m a senior now , I don ’ t want to miss the chance this time .
+A: I agree with you but I think you really need to talk to your mother and tell her what's on your mind .
+B: I ’ ll try , but what if she insists ?
+A: just let her know that the experience will be both amazing and rewarding . And more importantly , you can manage both your study and the job .
+B: do you think it will work ?
+A: sure . Every cloud has its silver lining . Just try .
+
+Human next turn (commissive): ok , I ’ ll do that . Thank you , Iris .
+Model next turn (inform): I hope so, I really don't want to disappoint her, but I also don't want to give up on this opportunity.
+
+Candidate 4
+----------------------------------------------------------------------
+Context:
+A: Hi , are you Catherine ?
+B: Yes , Jason , right ? Nice to meet you . Welcome to Taiwan .
+A: Thanks , good to meet you , too .
+B: You had a long flight , you must be tired .
+A: Yes , and the food was horrible !
+B: Oh , sorry to hear that . But , don worry ! Taiwan has plenty of great things to eat . First , lets get you to the hotel .
+
+Human next turn (question): Great ! How will we be getting there ?
+Model next turn (question): That sounds great, I could really use a shower and a nap, what's the plan after we check in?
+
+Candidate 5
+----------------------------------------------------------------------
+Context:
+A: I hate landing in the sand trap ! Now I'm probably going to waste strokes getting it out .
+B: At least you haven't landed in the water yet . I've done that on the last two holes .
+A: Could you hand me my wedge ? I'll try ...
+B: Here you go . I'll wait for you to get on the green before I putt .
+A: No . you go ahead and putt it out . Then I'Il go .
+
+Human next turn (commissive): No way , Mary . I'm going to let you go first . I don't want the pressure of putting first .
+Model next turn (inform): I'm not going to get it in from where I am, I'm like 20 feet away, you're closer than that with your shot out of the trap.
+
+Candidate 6
+----------------------------------------------------------------------
+Context:
+A: May , is the university a terrible place ?
+B: Surely not . Life in the university is fun . Why did you ask ?
+A: Because you study day in and day out for the entrance exam . So I figure you would study even harder after you ’ Ve got in .
+B: Studying in the university is not easy , but it's not as arduous as you think .
+A: How do you know that ? You haven't got in yet .
+B: Of course I know . I once attended Lisa's class , sitting quietly at the back of the classroom .
+A: Oh , really ? Were you not caught ?
+B: Of course not . You are allowed to attend any lecture , only if there are empty seats for you and you don't disturb the class . In universities , you study in a free and creative environment .
+A: What do you want to study in the university ? Have you thought about it ?
+B: This question has really been bothering me . I like Chinese literature , you know . But economics is really hot now , and it has a very good career prospect .
+A: I will choose what I like . You don't know what a torture it is for me to study English , because I don't like English .
+B: Though I like Chinese literature very much , I'm also interested in economics . It's a tough choice to make .
+A: You can decide later . You will have choices before you submit your university application form .
+
+Human next turn (commissive): Right . I have lots of time to think carefully before I make my final decision .
+Model next turn (inform): But I'm afraid if I don't make up my mind now, I won't be able to prepare myself well for the subject I eventually choose.
+
+Candidate 7
+----------------------------------------------------------------------
+Context:
+A: It's time for desserts ! Are you still hungry ?
+B: I've always got room for something sweet !
+A: what are you going to try first ?
+B: I've never tried traditional Greek yogurt , so I want to try that first .
+A: do they serve the yogurt with anything ?
+B: I believe they add locally produced honey to it .
+A: that sounds good . I'm going to start with an Italian tiramisu .
+B: do you want to try some of my yogurt . It's a favorite everyday dessert in Greece .
+A: ok . Mmm .
+B: what do you think ? How does it taste ?
+A: it's nice , but it's rather plain . Do you want to try my tiramisu ?
+B: sure . I'll just have a bite .
+A: what do you think ? Does it taste good ?
+B: it's absolutely delicious ! That is the best tiramisu I've ever had !
+A: I'm glad you like it . I don't care for it . Why don't you finish my tiramisu so that I can try one of those fried bananas ?
+
+Human next turn (commissive): ok . I've had one of those before . They're really sweet and crunchy .
+Model next turn (inform): Sounds like a plan, I'd be happy to finish your tiramisu, and I can also try one of the fried bananas with you.
+
+Candidate 8
+----------------------------------------------------------------------
+Context:
+A: Hello .
+B: Hello . Is there anything I can do for you ?
+A: Yes , please . I'd like to open a savings account . Would you please give me some advice ?
+
+Human next turn (commissive): Certainly , I'll be very happy to help you . Usually we offer current or fixed accounts for individuals .
+Model next turn (question): Of course, I'd be happy to help you with that, what kind of savings account are you looking for, a short-term or long-term one?
+
+Candidate 9
+----------------------------------------------------------------------
+Context:
+A: Operator , I want to make a correct oversea phone call to Beijing .
+B: Who would you like to talk to ?
+A: Rachel Jason .
+B: What is phone number ?
+A: The code is 880 , the area code is 010 , and the local number is 8824578 4
+B: Your name , please .
+
+Human next turn (commissive): Manicole Tan .
+Model next turn (inform): My name is Michael Davis.
+
+Candidate 10
+----------------------------------------------------------------------
+Context:
+A: Operator , I want to make a correct oversea phone call to Beijing .
+B: Who would you like to talk to ?
+A: Rachel Jason .
+B: What is phone number ?
+A: The code is 880 , the area code is 010 , and the local number is 8824578 4
+B: Your name , please .
+A: Manicole Tan .
+B: hold on , please .
+
+Human next turn (commissive): Ok , thank you .
+Model next turn (question): How long do I have to hold on, is the line to Beijing available now?
